@@ -1,0 +1,4 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="General Store" parallel="none"><test name="Appium Tests"><classes>
+<class name="appiumTests.LaunchApp"/><class name="appiumTests.LetsShop"/><class name="appiumTests.ValidateToastMessage"/><class name="appiumTests.ShopSelectingUnitedStates"/>
+</classes></test></suite>
